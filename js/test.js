@@ -7,13 +7,12 @@
  ========================================================================== */
 // The tasks the tester is asked to do. Edit the wording here.
 var TASKS = [
-  "Find a 2-bedroom home under $2,500 near good schools.",
-  "Check how good the schools are around one of the homes.",
-  "Ask the landlord if the home is still available.",
-  "Book a tour for a weekday afternoon.",
-  "Find your confirmation and say what happens next.",
-  "Change or cancel your tour."
+ "Find a 2-bedroom home under $2,500 in an area with good schools, and check the nearby schools.",
+ "Ask the landlord if the home is still available.",
+ "Book a tour for a weekday afternoon.",
+ "Find your tour, then change or cancel it."
 ];
+  
 // S.log counts every click and every form error since the page opened.
 S.log = { clicks: 0, errors: 0, t0: Date.now() };
 // TS = test state: participant id, results of finished tasks, and the task currently running.
