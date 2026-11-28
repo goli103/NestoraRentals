@@ -7,10 +7,12 @@
  ========================================================================== */
 // The tasks the tester is asked to do. Edit the wording here.
 var TASKS = [
- "Find a 2-bedroom home under $2,500 in an area with good schools, and check the nearby schools.",
+["Use the filters to find a 2-bedroom home under $2,500 in an area with good schools, then use the map to check the nearby schools.",
+ "Describe the home you want to the Nestora Agent, then choose one of its suggestions.",
  "Ask the landlord if the home is still available.",
  "Book a tour for a weekday afternoon.",
- "Find your tour, then change or cancel it."
+ "Find your confirmed tour in My Tours.",
+ "Change the date of your tour, or cancel it."
 ];
   
 // S.log counts every click and every form error since the page opened.
