@@ -11,7 +11,7 @@ function home() {
     avatarHtml() +
     '</div><div><h2>Nestora Agent <span class="avst" id="avst">Idle</span></h2></div>' +
     nestiHtml() +
-    '<div class="say" id="say" style="grid-column:1/-1">Hi, I\'m Nestora Agent. Describe the home you want in your own words.</div>' +
+    '<div class="say" id="say" style="grid-column:1/-1">Hi, I\'m Nesti\,Nestora Agent. Describe the home you want in your own words.</div>' +
     '<form id="aform"><input class="field" id="aq" type="text" placeholder="2-bed apartment downtown under $2500" aria-label="Ask the Nestora Agent" autocomplete="off"><button class="btn" type="submit">Ask</button></form>' +
     '<div class="chips" id="achips"></div><div class="chips"><button type="button" id="aplay" class="play">&#9654; Play sequence</button></div><div class="reply" id="areply" hidden></div></div>' +
     '<div class="panel filters"><div class="frow"><label class="lb" style="min-width:64px">Bedrooms</label><div class="seg" id="bseg" role="group" aria-label="Bedrooms"></div></div>' +
